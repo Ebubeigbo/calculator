@@ -1,0 +1,270 @@
+@font-face {
+    font-family: 'League Spartan';
+    src: url();
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Styles for the first theme */
+body {
+    background-color: hsl(222, 26%, 31%);
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    transition: background-color .2s ease-in ;
+}
+
+.main-calc {
+    margin: 30px;
+    justify-self: center;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#logo{
+    font-size: 20px;
+    align-self: flex-end;
+}
+
+.top, .theme {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.theme {
+    width: 90px;
+    font-size: xx-small;
+}
+
+.theme p {
+    align-self: flex-end;
+    padding: 5px;
+}
+
+.theme-slider {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+.toggle {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+}
+
+#bar {
+    background-color: hsl(223, 31%, 20%);
+    width: 100%;
+    height: 19px;
+    border-radius: 10px;
+    padding: 3px;
+    transition: background-color .2s ease-in ;
+    display: flex;
+}
+
+#slider {
+    border-radius: 50%;
+    position: absolute;
+    background-color: hsl(6, 63%, 50%);
+    width: 13px;
+    height: 13px;
+    left: auto;
+    transition: margin-left .2s ease-in, background-color .2s ease-in;
+}
+
+#bar input{
+    opacity: 0;
+    background: transparent;
+}
+
+#screen {
+    background-color: hsl(224, 36%, 15%);
+    width: 100%;
+    height: 90px;
+    padding: 0 20px;
+    color: hsl(0, 100%, 100%);
+    text-align: right;
+    align-content: center;
+    font-size: 42px;
+    border-radius: 5px;
+}
+
+#keypad {
+    background-color: hsl(223, 31%, 20%);
+    display: grid;
+    transition: background-color .2s ease-in ;
+    grid-template-columns: repeat(4, auto);
+    gap: 20px; 
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.keys, .funckeys {
+    background-color: hsl(0, 0%, 90%);
+    box-shadow: 0px 3px 1px hsl(28, 16%, 65%);
+    text-align: center;
+    align-content: center;
+    transition: background-color .2s ease-in ;
+    font-size: 32px;
+    font-weight: 700;
+    color: hsl(221, 14%, 31%);
+    border: none;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+#equals, #reset {
+    grid-column: span 2;
+    color: hsl(0, 100%, 100%);
+}
+
+#equals {
+    transition: background-color .2s ease-in ;
+    background-color: hsl(6, 63%, 50%);
+    box-shadow: 0px 3px 1px hsl(6, 70%, 34%);
+}
+
+#reset, #del {
+    transition: background-color .2s ease-in ;
+    background-color: hsl(225, 21%, 49%);
+    box-shadow: 0px 3px 1px hsl(224, 28%, 35%);
+    color: hsl(0, 100%, 100%);
+    font-size: 20px;
+}
+
+#reset:hover,
+#del:hover {
+    background-color: hsl(225, 76%, 77%);
+}
+
+.keys:hover,
+.funckeys:hover
+ {
+    background-color: hsl(0, 100%, 100%);
+    cursor: pointer;
+}
+
+#slider:hover,
+#equals:hover {
+    background-color: hsl(6, 88%, 66%);
+}
+
+
+/* Styles for the second theme */
+#theme2 {
+    background-color: hsl(0, 0%, 90%);
+}
+
+
+#theme2 .top,
+#theme2 .theme {
+    color: hsl(60, 10%, 19%);
+}
+
+#theme2 #bar,
+#theme2 #keypad {
+    color: hsl(60, 10%, 19%);
+    background-color: hsl(0, 5%, 81%);
+}
+
+#theme2 #screen{
+    color: hsl(60, 10%, 19%);
+    background-color: hsl(0, 0%, 93%);
+}
+
+#theme2 .keys{
+    color: hsl(60, 10%, 19%);
+    box-shadow: 0px 3px 1px hsl(35, 11%, 61%);
+}
+
+#theme2 #slider {
+    background-color: hsl(25, 98%, 40%);
+    margin-left: 13px;
+}
+
+#theme2 #equals{
+    background-color: hsl(25, 98%, 40%);
+    color: hsl(0, 100%, 100%);
+    box-shadow: 0px 3px 1px hsl(25, 99%, 27%);
+}
+
+#theme2 #del,
+#theme2 #reset {
+    color: hsl(0, 100%, 100%);
+    background-color: hsl(185, 42%, 37%);
+    box-shadow: 0px 3px 1px hsl(185, 58%, 25%);
+}
+
+#theme2 #reset:hover,
+#theme2 #del:hover {
+    background-color: hsl(185, 27%, 58%);
+}
+
+#theme2 #slider:hover,
+#theme2 #equals:hover {
+    background-color: hsl(25, 76%, 59%);
+}
+
+/* Styles for the third theme */
+#theme3 {
+    background-color: hsl(268, 75%, 9%);
+}
+
+#theme3 .top,
+#theme3 .theme {
+    color: hsl(52, 100%, 62%);
+}
+
+#theme3 #bar,
+#theme3 #keypad,
+#theme3 #screen {
+    color: hsl(52, 100%, 62%);
+    background-color: hsl(268, 71%, 12%);
+}
+
+#theme3 .keys{
+    color: hsl(52, 100%, 62%);
+    background-color: hsl(268, 47%, 21%);
+    box-shadow: 0px 3px 1px hsl(290, 70%, 36%);
+}
+
+#theme3 #slider {
+    background-color: hsl(176, 100%, 44%);
+    margin-left: 26px;
+}
+
+#theme3 #equals{
+    background-color: hsl(176, 100%, 44%);
+    color: hsl(198, 20%, 13%);
+    box-shadow: 0px 3px 1px hsl(177, 92%, 70%);
+}
+
+#theme3 #del,
+#theme3 #reset {
+    color: hsl(0, 100%, 100%);
+    background-color: hsl(281, 89%, 26%);
+    box-shadow: 0px 3px 1px hsl(285, 91%, 52%);
+}
+
+#theme3 .keys:hover {
+    background-color: hsl(266, 59%, 44%);
+    cursor: pointer;
+}
+
+#theme3 #reset:hover,
+#theme3 #del:hover {
+    background-color: hsl(281, 56%, 43%);
+}
+
+#theme3 #slider:hover,
+#theme3 #equals:hover {
+    background-color: hsl(176, 80%, 76%);
+}

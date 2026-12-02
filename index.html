@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | Calculator app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <div class="main-calc">
+
+    <!-- THEME Section -->
+    <div class="top">
+      <span id="logo">calc</span>
+      <div class="theme">
+        <p>THEME</p>
+        <div class="theme-slider">
+          <div class="toggle">
+            <label for="check1" id="tone">1</label>
+            <label for="check2" id="ttwo">2</label>
+            <label for="check3" id="tthree">3</label>
+          </div>
+          <span id="bar">
+            <input type="radio" name="check" id="check1" checked>
+            <input type="radio" name="check" id="check2">
+            <input type="radio" name="check" id="check3">
+            <div id="slider"></div>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESULT Section -->
+    <section id="screen">
+      <span id="result"></span>
+    </section>
+
+    <!-- KEYPAD Section -->
+    <section id="keypad">
+      <button class="keys" id="seven">7</button>
+      <button class="keys" id="eight">8</button>
+      <button class="keys" id="nine">9</button>
+      <button class="funckeys" id="del">DEL</button>
+      <button class="keys" id="four">4</button>
+      <button class="keys" id="five">5</button>
+      <button class="keys" id="six">6</button>
+      <button class="keys funckeys" id="plus">+</button>
+      <button class="keys" id="one">1</button>
+      <button class="keys" id="two">2</button>
+      <button class="keys" id="three">3</button>
+      <button class="keys funckeys" id="minus">-</button>
+      <button class="keys" id="dot">.</button>
+      <button class="keys" id="zero">0</button>
+      <button class="keys funckeys" id="divide">/</button>
+      <button class="keys funckeys" id="times">x</button>
+      <button class="funckeys" id="reset">RESET</button>
+      <button class="funckeys" id="equals">=</button>
+    </section>
+  </div>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="https://ebubeigbo.github.io" target="_blank">Igbo Donald Ebubechukwu</a>.
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
